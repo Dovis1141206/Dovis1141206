@@ -58,5 +58,5 @@ I write about development, server management, and learning experiences.
 ---
 
 ## 🎯 Goals
-- [열심히하는 개발자]
-- [자비스 같은 AI 비서를 만들고 싶은 개발자]
+- [Hard Work]
+- [?? like ??]
